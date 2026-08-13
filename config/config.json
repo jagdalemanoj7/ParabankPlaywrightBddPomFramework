@@ -1,0 +1,28 @@
+{
+    "app":{
+        "url":"https://parabank.parasoft.com/parabank/index.htm",
+        "title":"ParaBank | Welcome | Online Banking",
+        "username":"kim",
+        "password":"kim12",
+        "browser":"chromium",
+        "headless": false,
+        "channel": "chrome"
+    },
+    "db": {
+        "host": "localhost",
+        "port": 5432,
+        "username": "postgres",
+        "password": "admin",
+        "database": "dvdrental"
+    },
+    "api": {
+        "base_url": "https://api.github.com",
+        "owner": "manojjagdale2988",
+        "bearer_token": "Bearer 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"
+    },
+    "ollama": {
+        "model": "ollama/model:latest",
+        "temperature": 0.7,
+        "max_tokens": 1000
+    }
+}

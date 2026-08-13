@@ -1,0 +1,6 @@
+{
+    "homePageHeaderSmall": "p.smallText",
+    "accServHeader": "//h2[text()='Account Services']",
+    "totalBalance": "//b[text()='Total']/parent::td/following-sibling::td/b",
+    "logoutLink":"//a[text()='Log Out']"
+}

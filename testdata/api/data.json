@@ -1,0 +1,74 @@
+{
+    "duplicateRepoRequest": {
+        "requestType": "POST",
+        "endpoint": "/user/repos",
+        "payload": {
+            "name": "Projects",
+            "description": "This is a test repository created using Playwright TDD Framework",
+            "private": true
+        },
+        "expectedStatusCode": 422,
+        "expectedStatusMessage": "Unprocessable Entity",
+        "expectedErrorMessage": "Repository creation failed."
+    },
+
+    "validRepoRequest": {
+        "requestType": "POST",
+        "endpoint": "/user/repos",
+        "payload": {
+            "name": "testRepo1",
+            "description": "This is a test repository created using Playwright TDD Framework",
+            "private": true
+        },
+        "expectedStatusCode": 201,
+        "expectedStatusMessage": "Created",
+        "name": "testRepo1"
+    },
+    
+    "getRepoRequest": {
+        "requestType": "GET",
+        "endpoint": "/repos/manojjagdale2988/testRepo1",
+        "expectedStatusCode": 200,
+        "expectedStatusMessage": "OK",
+        "name": "testRepo1"
+    },   
+    
+    "updateRepoRequest": {
+        "requestType": "PATCH",
+        "endpoint": "/repos/manojjagdale2988/testRepo1",
+        "payload": {
+            "private": false
+        },
+        "expectedStatusCode": 200,
+        "expectedStatusMessage": "OK",
+        "expectedPrivate": false,
+        "name": "testRepo1"
+    },
+    
+    "deleteRepoRequest": {
+        "requestType": "DELETE",
+        "endpoint": "/repos/manojjagdale2988/testRepo1",
+        "expectedStatusCode": 204,
+        "expectedStatusMessage": "No Content"
+    },
+
+
+    
+
+
+
+
+
+    "updateFullRepoRequest": {
+        "requestType": "PUT",
+        "endpoint": "/repos/manojjagdale2988/testRepo1",
+        "payload": {
+            "name": "testRepo1",
+            "description": "This is a test repository created using Playwright TDD Framework",
+            "private": true
+        },
+        "expectedStatusCode": 200,
+        "expectedStatusMessage": "OK",
+        "expectedPrivate": true
+    }
+}

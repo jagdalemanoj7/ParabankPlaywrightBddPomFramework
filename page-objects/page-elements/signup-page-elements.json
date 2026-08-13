@@ -1,0 +1,17 @@
+{
+    
+    "signupHeader": "h1.title",
+    "signupDescription": "//p[contains(text(),'sign-up')]",
+    "firstNameTextBox": "input[id='customer.firstName']",
+    "lastNameTextBox": "input[id='customer.lastName']",
+    "addressTextBox": "input[id='customer.address.street']",
+    "cityTextBox": "input[id='customer.address.city']",
+    "stateTextBox": "input[id='customer.address.state']",
+    "zipCodeTextBox": "input[id='customer.address.zipCode']",
+    "phoneTextBox": "input[id='customer.phoneNumber']",
+    "ssnTextBox": "input[id='customer.ssn']",
+    "singupUsernameTextBox": "input[id='customer.username']",
+    "singupPasswordTextBox": "input[id='customer.password']",
+    "singupConfirmPasswordTextBox": "input[id='repeatedPassword']",
+    "signupButton": "input[value='Register']"
+}

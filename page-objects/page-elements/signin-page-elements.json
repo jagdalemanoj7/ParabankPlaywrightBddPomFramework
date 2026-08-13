@@ -1,0 +1,9 @@
+{
+    "paraBankLogo": "img.logo",
+    "paraBankCaption": "p.caption",
+    "customerLoginHeader": "h2",
+    "loginUsernameTextBox": "input[name='username']",
+    "loginPasswordTextBox": "input[name='password']",
+    "loginButton": "input[value='Log In']",
+    "registerLink": "//a[text()='Register']"
+}
