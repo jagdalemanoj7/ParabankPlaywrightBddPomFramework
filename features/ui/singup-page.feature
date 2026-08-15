@@ -1,4 +1,4 @@
-@signup
+@ui @signup
 Feature: Parabank SignUp Page Feature
     As a user, I want to use this feature file to verify test scenarios related to signup functionality in the Parabank application
   

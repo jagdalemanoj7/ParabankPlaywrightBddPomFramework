@@ -27,7 +27,7 @@ Then("Validate SignUp Page is Displayed", async function (this: CustomWorld) {
 });
 
 When("Provide valid user details", async function (this: CustomWorld) {
-    testData = data["Provide valid user details"];
+    testData = data[this.testInfo?.title as keyof typeof data]; //|| data["Provide valid user details"
     await this.signupPageSteps.ProvideSignUpDetails(
         testData["firstname"],
         testData["lastname"],

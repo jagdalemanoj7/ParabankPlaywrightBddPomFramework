@@ -1,24 +1,24 @@
 {
-    "Provide valid user details": {
-        "firstname": "Krish",
+    "Verify the Registration of a new user functionality": {
+        "firstname": "krish",
         "lastname": "Kumar",
-        "address":"mumbai",
-        "city":"mumbai",
-        "state":"mh",
-        "zip":"400001",
-        "phone":"9630258741",
-        "ssn":"401402"
-    },
+        "address": "mumbai",
+        "city": "mumbai",
+        "state": "mh",
+        "zip": "400001",
+        "phone": "9630258741",
+        "ssn": "401402"
+    },  
     "Verify login functionality with valid credentials": {
-        "username": "krish",
-        "password": "krish123"
+        "username": "kim",
+        "password": "kim12"
     },
     "Verify login functionality with invalid credentials": {
         "username": "invalid@gmail.com",
         "password": "invalidpassword"
     },
     "Verify logout functionality with valid credentials": {
-        "username": "krish",
-        "password": "krish123"
+        "username": "kim",
+        "password": "kim12"
     }
 }
